@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "首页",
+    "services": "服务",
+    "about": "关于我们",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "title": "通过战略营销",
+    "titleHighlight": "提升您的品牌",
+    "subtitle": "我们通过创新的数字策略和卓越的创意，将企业转变为市场领导者。",
+    "cta": "开始使用",
+    "learnMore": "了解更多"
+  },
+  "services": {
+    "title": "我们的服务",
+    "subtitle": "量身定制的全面营销解决方案，助您成功",
+    "digital": {
+      "title": "数字营销",
+      "description": "通过数据驱动的活动提升您的在线形象，提供可衡量的结果。"
+    },
+    "branding": {
+      "title": "品牌与设计",
+      "description": "创建令人难忘的品牌形象，与您的目标受众产生共鸣。"
+    },
+    "social": {
+      "title": "社交媒体",
+      "description": "通过战略性社交媒体管理来吸引和发展您的社区。"
+    },
+    "seo": {
+      "title": "SEO与分析",
+      "description": "通过高级分析改善您的搜索排名并跟踪性能。"
+    },
+    "content": {
+      "title": "内容策略",
+      "description": "用引人入胜的内容讲述您的故事，推动参与和转化。"
+    },
+    "consulting": {
+      "title": "营销咨询",
+      "description": "专家指导，帮助您做出明智的营销决策。"
+    }
+  },
+  "about": {
+    "title": "关于我们",
+    "description": "我们是全球营销机构，拥有十多年的经验，帮助企业充分发挥潜力。我们的创意专业人士和数据分析师团队共同努力，提供推动增长的创新解决方案。",
+    "subtitle": "您值得信赖的数字转型合作伙伴",
+    "stats": {
+      "clients": "满意客户",
+      "projects": "完成项目",
+      "years": "年经验",
+      "team": "团队成员"
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "让我们讨论如何帮助您的业务增长",
+    "name": "姓名",
+    "email": "电子邮件",
+    "message": "留言",
+    "send": "发送留言",
+    "info": {
+      "address": "营销街123号，商业区",
+      "phone": "+1 (555) 123-4567",
+      "email": "hello@marketingcompany.com"
+    }
+  },
+  "footer": {
+    "description": "通过创新营销解决方案转变业务。",
+    "quickLinks": "快速链接",
+    "services": "服务",
+    "contact": "联系我们",
+    "rights": "保留所有权利。"
+  }
+}

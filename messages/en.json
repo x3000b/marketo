@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Elevate Your Brand with",
+    "titleHighlight": "Strategic Marketing",
+    "subtitle": "We transform businesses into market leaders through innovative digital strategies and creative excellence.",
+    "cta": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive marketing solutions tailored to your success",
+    "digital": {
+      "title": "Digital Marketing",
+      "description": "Boost your online presence with data-driven campaigns that deliver measurable results."
+    },
+    "branding": {
+      "title": "Branding & Design",
+      "description": "Create memorable brand identities that resonate with your target audience."
+    },
+    "social": {
+      "title": "Social Media",
+      "description": "Engage and grow your community with strategic social media management."
+    },
+    "seo": {
+      "title": "SEO & Analytics",
+      "description": "Improve your search rankings and track performance with advanced analytics."
+    },
+    "content": {
+      "title": "Content Strategy",
+      "description": "Tell your story with compelling content that drives engagement and conversions."
+    },
+    "consulting": {
+      "title": "Marketing Consulting",
+      "description": "Expert guidance to help you make informed marketing decisions."
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Your trusted partner in digital transformation",
+    "description": "We are a global marketing agency with over a decade of experience helping businesses reach their full potential. Our team of creative professionals and data analysts work together to deliver innovative solutions that drive growth.",
+    "stats": {
+      "clients": "Happy Clients",
+      "projects": "Projects Completed",
+      "years": "Years Experience",
+      "team": "Team Members"
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's discuss how we can help grow your business",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "info": {
+      "address": "123 Marketing Street, Business District",
+      "phone": "+1 (555) 123-4567",
+      "email": "hello@marketingcompany.com"
+    }
+  },
+  "footer": {
+    "description": "Transforming businesses through innovative marketing solutions.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  }
+}

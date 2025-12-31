@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Élevez votre marque avec un",
+    "titleHighlight": "Marketing Stratégique",
+    "subtitle": "Nous transformons les entreprises en leaders du marché grâce à des stratégies numériques innovantes et l'excellence créative.",
+    "cta": "Commencer",
+    "learnMore": "En savoir plus"
+  },
+  "services": {
+    "title": "Nos Services",
+    "subtitle": "Solutions marketing complètes adaptées à votre succès",
+    "digital": {
+      "title": "Marketing Numérique",
+      "description": "Boostez votre présence en ligne avec des campagnes basées sur les données qui produisent des résultats mesurables."
+    },
+    "branding": {
+      "title": "Identité & Design",
+      "description": "Créez des identités de marque mémorables qui résonnent avec votre public cible."
+    },
+    "social": {
+      "title": "Médias Sociaux",
+      "description": "Engagez et développez votre communauté avec une gestion stratégique des médias sociaux."
+    },
+    "seo": {
+      "title": "SEO & Analytics",
+      "description": "Améliorez votre classement dans les moteurs de recherche et suivez les performances avec des analyses avancées."
+    },
+    "content": {
+      "title": "Stratégie de Contenu",
+      "description": "Racontez votre histoire avec un contenu convaincant qui génère de l'engagement et des conversions."
+    },
+    "consulting": {
+      "title": "Conseil en Marketing",
+      "description": "Guidance experte pour vous aider à prendre des décisions marketing éclairées."
+    }
+  },
+  "about": {
+    "title": "À Propos de Nous",
+    "subtitle": "Votre partenaire de confiance en transformation numérique",
+    "description": "Nous sommes une agence marketing mondiale avec plus d'une décennie d'expérience aidant les entreprises à atteindre leur plein potentiel. Notre équipe de professionnels créatifs et d'analystes de données travaillent ensemble pour fournir des solutions innovantes qui stimulent la croissance.",
+    "stats": {
+      "clients": "Clients Satisfaits",
+      "projects": "Projets Réalisés",
+      "years": "Années d'Expérience",
+      "team": "Membres de l'Équipe"
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Discutons de la façon dont nous pouvons aider à développer votre entreprise",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "send": "Envoyer le Message",
+    "info": {
+      "address": "123 Rue Marketing, Quartier d'Affaires",
+      "phone": "+1 (555) 123-4567",
+      "email": "hello@marketingcompany.com"
+    }
+  },
+  "footer": {
+    "description": "Transformer les entreprises grâce à des solutions marketing innovantes.",
+    "quickLinks": "Liens Rapides",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "Tous droits réservés."
+  }
+}
