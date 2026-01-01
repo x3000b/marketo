@@ -76,8 +76,38 @@ export default function Services() {
   };
 
   return (
-    <section id="services" className="py-20 bg-white dark:bg-gray-900 transition-colors duration-300">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="services" className="relative py-20 bg-white dark:bg-gray-900 transition-colors duration-300 overflow-hidden">
+      {/* Animated Background with Blur */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <motion.div
+          className="absolute top-1/4 left-0 w-96 h-96 bg-primary-300 dark:bg-primary-800 rounded-full filter blur-3xl opacity-20 dark:opacity-10"
+          animate={{
+            x: [0, 200, 0],
+            y: [0, -100, 0],
+            scale: [1, 1.3, 1],
+          }}
+          transition={{
+            duration: 20,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        />
+        <motion.div
+          className="absolute bottom-1/4 right-0 w-96 h-96 bg-accent-300 dark:bg-accent-800 rounded-full filter blur-3xl opacity-20 dark:opacity-10"
+          animate={{
+            x: [0, -200, 0],
+            y: [0, 100, 0],
+            scale: [1, 1.2, 1],
+          }}
+          transition={{
+            duration: 25,
+            repeat: Infinity,
+            ease: "easeInOut",
+            delay: 0.5,
+          }}
+        />
+      </div>
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div
           className="text-center mb-16"
           initial={{ opacity: 0, y: 30 }}
@@ -106,25 +136,33 @@ export default function Services() {
               <motion.div
                 key={index}
                 variants={itemVariants}
-                className="group relative bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 dark:border-gray-700"
+                className="group relative bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 dark:border-gray-700 hover-lift overflow-hidden"
                 whileHover={{ y: -10 }}
               >
-                <div className={`w-16 h-16 rounded-xl bg-gradient-to-br ${service.gradient} flex items-center justify-center mb-6 transform group-hover:scale-110 transition-transform duration-300`}>
-                  <Icon className="w-8 h-8 text-white" />
+                {/* Background gradient on hover */}
+                <div className={`absolute inset-0 bg-gradient-to-br ${service.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300`}></div>
+                
+                {/* Decorative corner element */}
+                <div className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-br ${service.gradient} opacity-0 group-hover:opacity-10 rounded-bl-full transition-opacity duration-300`}></div>
+                
+                <div className="relative z-10">
+                  <div className={`w-16 h-16 rounded-xl bg-gradient-to-br ${service.gradient} flex items-center justify-center mb-6 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg group-hover:shadow-xl`}>
+                    <Icon className="w-8 h-8 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-300">
+                    {service.title}
+                  </h3>
+                  <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                    {service.description}
+                  </p>
+                  <motion.div
+                    className="flex items-center text-primary-600 dark:text-primary-400 font-semibold group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300"
+                    whileHover={{ x: 5 }}
+                  >
+                    <span>Learn more</span>
+                    <ArrowRight className="w-5 h-5 ml-2 rtl:mr-2 rtl:ml-0 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
+                  </motion.div>
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
-                  {service.title}
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-                  {service.description}
-                </p>
-                <motion.div
-                  className="flex items-center text-primary-600 dark:text-primary-400 font-semibold"
-                  whileHover={{ x: 5 }}
-                >
-                  <span>Learn more</span>
-                  <ArrowRight className="w-5 h-5 ml-2 rtl:mr-2 rtl:ml-0" />
-                </motion.div>
               </motion.div>
             );
           })}

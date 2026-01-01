@@ -3,6 +3,7 @@
     "home": "Home",
     "services": "Services",
     "about": "About",
+    "portfolio": "Portfolio",
     "contact": "Contact"
   },
   "hero": {
@@ -44,11 +45,16 @@
     "title": "About Us",
     "subtitle": "Your trusted partner in digital transformation",
     "description": "We are a global marketing agency with over a decade of experience helping businesses reach their full potential. Our team of creative professionals and data analysts work together to deliver innovative solutions that drive growth.",
+    "description2": "With expertise spanning digital marketing, brand strategy, content creation, and data analytics, we provide end-to-end solutions that transform how businesses connect with their audiences. Our data-driven approach combined with creative excellence ensures measurable results and sustainable growth for our clients worldwide.",
     "stats": {
       "clients": "Happy Clients",
       "projects": "Projects Completed",
       "years": "Years Experience",
       "team": "Team Members"
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "To empower businesses worldwide with cutting-edge marketing strategies that drive sustainable growth and create lasting impact in the digital landscape."
     }
   },
   "contact": {
@@ -67,8 +73,138 @@
   "footer": {
     "description": "Transforming businesses through innovative marketing solutions.",
     "quickLinks": "Quick Links",
+    "about": "About Us",
     "services": "Services",
     "contact": "Contact",
     "rights": "All rights reserved."
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Don't just take our word for it. See what our satisfied clients have to say about working with us.",
+    "testimonial1": {
+      "name": "Sarah Johnson",
+      "role": "CEO",
+      "company": "TechStart Inc.",
+      "content": "Working with this marketing team transformed our business. Their strategic approach and creative solutions helped us achieve 300% growth in just 6 months. Highly recommended!"
+    },
+    "testimonial2": {
+      "name": "Michael Chen",
+      "role": "Marketing Director",
+      "company": "Global Solutions",
+      "content": "The best marketing agency we've worked with. They understand our brand deeply and deliver results that exceed expectations. Our online presence has never been stronger."
+    },
+    "testimonial3": {
+      "name": "Emma Williams",
+      "role": "Founder",
+      "company": "Design Studio",
+      "content": "Their team is professional, creative, and results-driven. They helped us establish a strong brand identity and reach our target audience effectively. Truly exceptional service!"
+    }
+  },
+  "portfolio": {
+    "title": "Our Success Stories",
+    "subtitle": "Explore how we've helped businesses achieve remarkable growth and success",
+    "viewCase": "View Case Study",
+    "project1": {
+      "title": "E-Commerce Transformation",
+      "category": "Digital Marketing",
+      "description": "Complete digital transformation for a leading e-commerce platform, resulting in significant growth in online sales and customer engagement.",
+      "result1": {
+        "label": "Revenue Increase",
+        "value": "+250%"
+      },
+      "result2": {
+        "label": "New Customers",
+        "value": "50K+"
+      }
+    },
+    "project2": {
+      "title": "Brand Rejuvenation",
+      "category": "Branding",
+      "description": "Complete brand identity redesign for a tech startup, establishing a strong market presence and increasing brand recognition by 400%.",
+      "result1": {
+        "label": "Brand Awareness",
+        "value": "+400%"
+      },
+      "result2": {
+        "label": "Awards Won",
+        "value": "5"
+      }
+    },
+    "project3": {
+      "title": "Social Media Mastery",
+      "category": "Social Media",
+      "description": "Strategic social media campaign that increased engagement rates and built a community of over 200K active followers across platforms.",
+      "result1": {
+        "label": "Engagement Rate",
+        "value": "+180%"
+      },
+      "result2": {
+        "label": "Followers",
+        "value": "200K+"
+      }
+    }
+  },
+  "pricing": {
+    "title": "Pricing Plans",
+    "subtitle": "Choose the perfect plan that fits your business needs and budget",
+    "popular": "Most Popular",
+    "getStarted": "Get Started",
+    "plan1": {
+      "name": "Starter",
+      "price": "$999",
+      "period": "/month",
+      "description": "Perfect for small businesses getting started",
+      "feature1": "Basic SEO optimization",
+      "feature2": "Social media management (3 platforms)",
+      "feature3": "Monthly analytics report",
+      "feature4": "Email support",
+      "feature5": "Content creation (10 posts/month)"
+    },
+    "plan2": {
+      "name": "Professional",
+      "price": "$2,499",
+      "period": "/month",
+      "description": "Ideal for growing businesses",
+      "feature1": "Advanced SEO & analytics",
+      "feature2": "Social media management (all platforms)",
+      "feature3": "Weekly strategy sessions",
+      "feature4": "Priority support",
+      "feature5": "Content creation (30 posts/month)",
+      "feature6": "PPC campaign management"
+    },
+    "plan3": {
+      "name": "Enterprise",
+      "price": "Custom",
+      "period": "",
+      "description": "Tailored solutions for large organizations",
+      "feature1": "Full-service marketing suite",
+      "feature2": "Dedicated account manager",
+      "feature3": "Custom strategy development",
+      "feature4": "24/7 priority support",
+      "feature5": "Unlimited content creation",
+      "feature6": "Multi-channel campaign management",
+      "feature7": "Advanced analytics & reporting"
+    }
+  },
+  "process": {
+    "title": "Our Process",
+    "subtitle": "A proven methodology that delivers exceptional results",
+    "step1": {
+      "title": "Discovery & Research",
+      "description": "We begin by understanding your business, target audience, and market position. Through comprehensive research and analysis, we identify opportunities and challenges."
+    },
+    "step2": {
+      "title": "Strategy Development",
+      "description": "Based on our research, we develop a customized marketing strategy that aligns with your goals. We create a detailed roadmap with clear objectives and KPIs."
+    },
+    "step3": {
+      "title": "Implementation",
+      "description": "Our team executes the strategy with precision and creativity. We launch campaigns, create content, and optimize continuously to ensure maximum impact."
+    },
+    "step4": {
+      "title": "Optimization & Growth",
+      "description": "We monitor performance closely, analyze data, and optimize strategies in real-time. Regular reporting and refinements ensure continuous growth and improvement."
+    },
+    "cta": "Start Your Journey"
   }
 }

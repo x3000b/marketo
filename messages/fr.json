@@ -3,6 +3,7 @@
     "home": "Accueil",
     "services": "Services",
     "about": "À propos",
+    "portfolio": "Portfolio",
     "contact": "Contact"
   },
   "hero": {
@@ -44,11 +45,16 @@
     "title": "À Propos de Nous",
     "subtitle": "Votre partenaire de confiance en transformation numérique",
     "description": "Nous sommes une agence marketing mondiale avec plus d'une décennie d'expérience aidant les entreprises à atteindre leur plein potentiel. Notre équipe de professionnels créatifs et d'analystes de données travaillent ensemble pour fournir des solutions innovantes qui stimulent la croissance.",
+    "description2": "Avec une expertise couvrant le marketing numérique, la stratégie de marque, la création de contenu et l'analyse de données, nous fournissons des solutions de bout en bout qui transforment la façon dont les entreprises se connectent avec leur public. Notre approche axée sur les données combinée à l'excellence créative garantit des résultats mesurables et une croissance durable pour nos clients dans le monde entier.",
     "stats": {
       "clients": "Clients Satisfaits",
       "projects": "Projets Réalisés",
       "years": "Années d'Expérience",
       "team": "Membres de l'Équipe"
+    },
+    "mission": {
+      "title": "Notre Mission",
+      "description": "Autonomiser les entreprises du monde entier grâce à des stratégies marketing de pointe qui stimulent une croissance durable et créent un impact durable dans le paysage numérique."
     }
   },
   "contact": {
@@ -67,8 +73,138 @@
   "footer": {
     "description": "Transformer les entreprises grâce à des solutions marketing innovantes.",
     "quickLinks": "Liens Rapides",
+    "about": "À propos",
     "services": "Services",
     "contact": "Contact",
     "rights": "Tous droits réservés."
+  },
+  "testimonials": {
+    "title": "Ce Que Disent Nos Clients",
+    "subtitle": "Ne nous croyez pas sur parole. Découvrez ce que nos clients satisfaits disent de notre collaboration.",
+    "testimonial1": {
+      "name": "Sarah Johnson",
+      "role": "PDG",
+      "company": "TechStart Inc.",
+      "content": "Travailler avec cette équipe marketing a transformé notre entreprise. Leur approche stratégique et leurs solutions créatives nous ont aidés à atteindre 300% de croissance en seulement 6 mois. Hautement recommandé!"
+    },
+    "testimonial2": {
+      "name": "Michael Chen",
+      "role": "Directeur Marketing",
+      "company": "Global Solutions",
+      "content": "La meilleure agence marketing avec laquelle nous avons travaillé. Ils comprennent profondément notre marque et livrent des résultats qui dépassent les attentes. Notre présence en ligne n'a jamais été aussi forte."
+    },
+    "testimonial3": {
+      "name": "Emma Williams",
+      "role": "Fondatrice",
+      "company": "Design Studio",
+      "content": "Leur équipe est professionnelle, créative et axée sur les résultats. Ils nous ont aidés à établir une identité de marque solide et à atteindre notre public cible efficacement. Service vraiment exceptionnel!"
+    }
+  },
+  "portfolio": {
+    "title": "Nos Histoires de Succès",
+    "subtitle": "Découvrez comment nous avons aidé les entreprises à réaliser une croissance et un succès remarquables",
+    "viewCase": "Voir l'Étude de Cas",
+    "project1": {
+      "title": "Transformation E-Commerce",
+      "category": "Marketing Numérique",
+      "description": "Transformation numérique complète pour une plateforme e-commerce de premier plan, entraînant une croissance significative des ventes en ligne et de l'engagement client.",
+      "result1": {
+        "label": "Augmentation des Revenus",
+        "value": "+250%"
+      },
+      "result2": {
+        "label": "Nouveaux Clients",
+        "value": "50K+"
+      }
+    },
+    "project2": {
+      "title": "Rajeunissement de Marque",
+      "category": "Identité de Marque",
+      "description": "Refonte complète de l'identité de marque pour une startup technologique, établissant une forte présence sur le marché et augmentant la reconnaissance de la marque de 400%.",
+      "result1": {
+        "label": "Notoriété de Marque",
+        "value": "+400%"
+      },
+      "result2": {
+        "label": "Prix Remportés",
+        "value": "5"
+      }
+    },
+    "project3": {
+      "title": "Maîtrise des Médias Sociaux",
+      "category": "Médias Sociaux",
+      "description": "Campagne stratégique sur les médias sociaux qui a augmenté les taux d'engagement et construit une communauté de plus de 200K abonnés actifs sur toutes les plateformes.",
+      "result1": {
+        "label": "Taux d'Engagement",
+        "value": "+180%"
+      },
+      "result2": {
+        "label": "Abonnés",
+        "value": "200K+"
+      }
+    }
+  },
+  "pricing": {
+    "title": "Plans Tarifaires",
+    "subtitle": "Choisissez le plan parfait qui correspond aux besoins et au budget de votre entreprise",
+    "popular": "Le Plus Populaire",
+    "getStarted": "Commencer",
+    "plan1": {
+      "name": "Démarrage",
+      "price": "999€",
+      "period": "/mois",
+      "description": "Parfait pour les petites entreprises qui démarrent",
+      "feature1": "Optimisation SEO de base",
+      "feature2": "Gestion des médias sociaux (3 plateformes)",
+      "feature3": "Rapport d'analyse mensuel",
+      "feature4": "Support par email",
+      "feature5": "Création de contenu (10 publications/mois)"
+    },
+    "plan2": {
+      "name": "Professionnel",
+      "price": "2,499€",
+      "period": "/mois",
+      "description": "Idéal pour les entreprises en croissance",
+      "feature1": "SEO et analyses avancés",
+      "feature2": "Gestion des médias sociaux (toutes plateformes)",
+      "feature3": "Sessions stratégiques hebdomadaires",
+      "feature4": "Support prioritaire",
+      "feature5": "Création de contenu (30 publications/mois)",
+      "feature6": "Gestion de campagnes PPC"
+    },
+    "plan3": {
+      "name": "Entreprise",
+      "price": "Personnalisé",
+      "period": "",
+      "description": "Solutions sur mesure pour les grandes organisations",
+      "feature1": "Suite marketing complète",
+      "feature2": "Gestionnaire de compte dédié",
+      "feature3": "Développement de stratégie personnalisée",
+      "feature4": "Support prioritaire 24/7",
+      "feature5": "Création de contenu illimitée",
+      "feature6": "Gestion de campagnes multi-canal",
+      "feature7": "Analyses et rapports avancés"
+    }
+  },
+  "process": {
+    "title": "Notre Processus",
+    "subtitle": "Une méthodologie éprouvée qui livre des résultats exceptionnels",
+    "step1": {
+      "title": "Découverte et Recherche",
+      "description": "Nous commençons par comprendre votre entreprise, votre public cible et votre position sur le marché. Grâce à une recherche et une analyse approfondies, nous identifions les opportunités et les défis."
+    },
+    "step2": {
+      "title": "Développement de la Stratégie",
+      "description": "Basé sur notre recherche, nous développons une stratégie marketing personnalisée qui s'aligne sur vos objectifs. Nous créons une feuille de route détaillée avec des objectifs et KPI clairs."
+    },
+    "step3": {
+      "title": "Implémentation",
+      "description": "Notre équipe exécute la stratégie avec précision et créativité. Nous lançons des campagnes, créons du contenu et optimisons continuellement pour garantir un impact maximum."
+    },
+    "step4": {
+      "title": "Optimisation et Croissance",
+      "description": "Nous surveillons étroitement les performances, analysons les données et optimisons les stratégies en temps réel. Les rapports et améliorations réguliers garantissent une croissance et une amélioration continues."
+    },
+    "cta": "Commencer Votre Voyage"
   }
 }

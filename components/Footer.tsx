@@ -48,7 +48,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href={getLocalizedPath('/#about')} className="hover:text-primary-400 dark:hover:text-primary-500 transition-colors">
-                  About Us
+                  {t('about')}
                 </Link>
               </li>
               <li>

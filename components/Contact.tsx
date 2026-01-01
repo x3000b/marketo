@@ -43,8 +43,38 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="py-20 bg-white dark:bg-gray-900 transition-colors duration-300">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="contact" className="relative py-20 bg-white dark:bg-gray-900 transition-colors duration-300 overflow-hidden">
+      {/* Animated Background with Blur */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <motion.div
+          className="absolute top-1/3 right-1/4 w-[460px] h-[460px] bg-primary-300 dark:bg-primary-800 rounded-full filter blur-3xl opacity-20 dark:opacity-10"
+          animate={{
+            x: [0, -140, 140, 0],
+            y: [0, 120, -120, 0],
+            scale: [1, 1.3, 1, 1],
+          }}
+          transition={{
+            duration: 26,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        />
+        <motion.div
+          className="absolute bottom-1/3 left-1/4 w-[440px] h-[440px] bg-accent-300 dark:bg-accent-800 rounded-full filter blur-3xl opacity-20 dark:opacity-10"
+          animate={{
+            x: [0, 150, -150, 0],
+            y: [0, -130, 130, 0],
+            scale: [1, 1.2, 1.1, 1],
+          }}
+          transition={{
+            duration: 28,
+            repeat: Infinity,
+            ease: "easeInOut",
+            delay: 0.7,
+          }}
+        />
+      </div>
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div
           className="text-center mb-16"
           initial={{ opacity: 0, y: 30 }}
@@ -75,19 +105,20 @@ export default function Contact() {
                 <motion.a
                   key={index}
                   href={info.href}
-                  className="flex items-start space-x-4 rtl:space-x-reverse p-6 bg-gray-50 dark:bg-gray-800 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors group"
+                  className="flex items-start space-x-4 rtl:space-x-reverse p-6 bg-gray-50 dark:bg-gray-800 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-700 transition-all duration-300 group hover-lift relative overflow-hidden"
                   whileHover={{ x: 10 }}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
                 >
-                  <div className="w-12 h-12 bg-gradient-primary rounded-lg flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+                  <div className="absolute inset-0 bg-gradient-to-r from-primary-50 to-accent-50 dark:from-primary-900/20 dark:to-accent-900/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <div className="w-12 h-12 bg-gradient-primary rounded-lg flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg group-hover:shadow-xl relative z-10">
                     <Icon className="w-6 h-6 text-white" />
                   </div>
-                  <div>
-                    <div className="text-sm text-gray-500 dark:text-gray-400 mb-1">{info.label}</div>
-                    <div className="text-lg font-semibold text-gray-900 dark:text-white">{info.value}</div>
+                  <div className="relative z-10">
+                    <div className="text-sm text-gray-500 dark:text-gray-400 mb-1 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-300">{info.label}</div>
+                    <div className="text-lg font-semibold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-300">{info.value}</div>
                   </div>
                 </motion.a>
               );
@@ -148,12 +179,13 @@ export default function Contact() {
 
               <motion.button
                 type="submit"
-                className="w-full bg-gradient-primary text-white py-4 rounded-lg font-semibold text-lg shadow-lg hover:shadow-xl transition-all flex items-center justify-center space-x-2 rtl:space-x-reverse"
-                whileHover={{ scale: 1.02 }}
+                className="w-full bg-gradient-primary text-white py-4 rounded-lg font-semibold text-lg shadow-lg hover:shadow-xl glow-effect transition-all duration-300 flex items-center justify-center space-x-2 rtl:space-x-reverse relative overflow-hidden group/btn"
+                whileHover={{ scale: 1.02, y: -2 }}
                 whileTap={{ scale: 0.98 }}
               >
-                <span>{t('send')}</span>
-                <Send className="w-5 h-5" />
+                <span className="relative z-10">{t('send')}</span>
+                <Send className="w-5 h-5 relative z-10 group-hover/btn:translate-x-1 rtl:group-hover/btn:-translate-x-1 transition-transform duration-300" />
+                <div className="absolute inset-0 bg-gradient-to-r from-primary-400 to-accent-500 opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300"></div>
               </motion.button>
             </div>
           </motion.form>

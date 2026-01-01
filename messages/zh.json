@@ -3,6 +3,7 @@
     "home": "首页",
     "services": "服务",
     "about": "关于我们",
+    "portfolio": "作品集",
     "contact": "联系我们"
   },
   "hero": {
@@ -43,12 +44,17 @@
   "about": {
     "title": "关于我们",
     "description": "我们是全球营销机构，拥有十多年的经验，帮助企业充分发挥潜力。我们的创意专业人士和数据分析师团队共同努力，提供推动增长的创新解决方案。",
+    "description2": "凭借涵盖数字营销、品牌战略、内容创作和数据分析的专业知识，我们提供端到端的解决方案，改变企业与受众的连接方式。我们的数据驱动方法结合创意卓越，为全球客户确保可衡量的结果和可持续的增长。",
     "subtitle": "您值得信赖的数字转型合作伙伴",
     "stats": {
       "clients": "满意客户",
       "projects": "完成项目",
       "years": "年经验",
       "team": "团队成员"
+    },
+    "mission": {
+      "title": "我们的使命",
+      "description": "通过前沿的营销策略赋能全球企业，推动可持续增长，在数字领域创造持久影响。"
     }
   },
   "contact": {
@@ -67,8 +73,138 @@
   "footer": {
     "description": "通过创新营销解决方案转变业务。",
     "quickLinks": "快速链接",
+    "about": "关于我们",
     "services": "服务",
     "contact": "联系我们",
     "rights": "保留所有权利。"
+  },
+  "testimonials": {
+    "title": "客户评价",
+    "subtitle": "不要只相信我们的话。看看我们满意的客户对与我们合作的评价。",
+    "testimonial1": {
+      "name": "Sarah Johnson",
+      "role": "首席执行官",
+      "company": "TechStart Inc.",
+      "content": "与这个营销团队合作改变了我们的业务。他们的战略方法和创意解决方案帮助我们在短短6个月内实现了300%的增长。强烈推荐！"
+    },
+    "testimonial2": {
+      "name": "Michael Chen",
+      "role": "营销总监",
+      "company": "Global Solutions",
+      "content": "我们合作过的最好的营销机构。他们深入了解我们的品牌，并提供了超出预期的结果。我们的在线影响力从未如此强大。"
+    },
+    "testimonial3": {
+      "name": "Emma Williams",
+      "role": "创始人",
+      "company": "Design Studio",
+      "content": "他们的团队专业、有创造力且注重结果。他们帮助我们建立了强大的品牌形象，并有效地触达了目标受众。真正卓越的服务！"
+    }
+  },
+  "portfolio": {
+    "title": "成功案例",
+    "subtitle": "探索我们如何帮助企业实现显著增长和成功",
+    "viewCase": "查看案例研究",
+    "project1": {
+      "title": "电子商务转型",
+      "category": "数字营销",
+      "description": "为领先的电子商务平台进行完整的数字化转型，实现在线销售额和客户参与度的显著增长。",
+      "result1": {
+        "label": "收入增长",
+        "value": "+250%"
+      },
+      "result2": {
+        "label": "新客户",
+        "value": "5万+"
+      }
+    },
+    "project2": {
+      "title": "品牌焕新",
+      "category": "品牌设计",
+      "description": "为科技初创公司进行完整的品牌形象重新设计，建立了强大的市场影响力，品牌认知度提高了400%。",
+      "result1": {
+        "label": "品牌知名度",
+        "value": "+400%"
+      },
+      "result2": {
+        "label": "获奖数量",
+        "value": "5"
+      }
+    },
+    "project3": {
+      "title": "社交媒体精通",
+      "category": "社交媒体",
+      "description": "战略性社交媒体活动，提高了参与率，并建立了超过20万活跃粉丝的跨平台社区。",
+      "result1": {
+        "label": "参与率",
+        "value": "+180%"
+      },
+      "result2": {
+        "label": "粉丝数",
+        "value": "20万+"
+      }
+    }
+  },
+  "pricing": {
+    "title": "价格方案",
+    "subtitle": "选择最适合您业务需求和预算的完美方案",
+    "popular": "最受欢迎",
+    "getStarted": "开始使用",
+    "plan1": {
+      "name": "入门版",
+      "price": "¥6999",
+      "period": "/月",
+      "description": "非常适合刚开始的小型企业",
+      "feature1": "基础SEO优化",
+      "feature2": "社交媒体管理（3个平台）",
+      "feature3": "月度分析报告",
+      "feature4": "邮件支持",
+      "feature5": "内容创作（每月10篇）"
+    },
+    "plan2": {
+      "name": "专业版",
+      "price": "¥17499",
+      "period": "/月",
+      "description": "适合成长型企业",
+      "feature1": "高级SEO和分析",
+      "feature2": "社交媒体管理（所有平台）",
+      "feature3": "每周战略会议",
+      "feature4": "优先支持",
+      "feature5": "内容创作（每月30篇）",
+      "feature6": "PPC广告活动管理"
+    },
+    "plan3": {
+      "name": "企业版",
+      "price": "定制",
+      "period": "",
+      "description": "为大型组织量身定制的解决方案",
+      "feature1": "全服务营销套件",
+      "feature2": "专属客户经理",
+      "feature3": "定制策略开发",
+      "feature4": "24/7优先支持",
+      "feature5": "无限内容创作",
+      "feature6": "多渠道活动管理",
+      "feature7": "高级分析和报告"
+    }
+  },
+  "process": {
+    "title": "我们的流程",
+    "subtitle": "经过验证的方法论，提供卓越成果",
+    "step1": {
+      "title": "探索与研究",
+      "description": "我们首先了解您的业务、目标受众和市场定位。通过全面的研究和分析，我们识别机会和挑战。"
+    },
+    "step2": {
+      "title": "策略制定",
+      "description": "基于我们的研究，我们制定与您的目标一致的自定义营销策略。我们创建详细的路标，包含明确的目标和KPI。"
+    },
+    "step3": {
+      "title": "实施执行",
+      "description": "我们的团队精准而富有创意地执行策略。我们启动活动、创建内容并持续优化，以确保最大影响。"
+    },
+    "step4": {
+      "title": "优化与增长",
+      "description": "我们密切监控绩效，分析数据并实时优化策略。定期报告和改进确保持续增长和改进。"
+    },
+    "cta": "开始您的旅程"
   }
 }
